@@ -59,7 +59,7 @@
     "redhat.vscode-yaml"
   ],
   "name": "my-vscode-extensions",
-  "publisher": "Edgar",
+  "publisher": "EdgarBenavides",
   "repository": {
     "directory": "my-vscode-extensions",
     "type": "git",
